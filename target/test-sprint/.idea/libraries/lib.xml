@@ -1,0 +1,23 @@
+<component name="libraryTable">
+  <library name="lib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/postgresql-42.6.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-core-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/micrometer-commons-1.12.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-beans-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-context-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-web-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-aop-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/veda-1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-expression-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-jcl-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/spring-webmvc-6.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/checker-qual-3.31.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/micrometer-observation-1.12.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/jakarta.el-api-5.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/temp/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-3.0.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,17 @@
+{
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "/Users/randriamalalavalisoa/Mr Naina/Sprint1/Framework-Spring.jar",
+            "/Users/randriamalalavalisoa/Mr Naina/Sprint2/Framework-Spring.jar",
+            "/Users/randriamalalavalisoa/Mr Naina/Sprint3/Framework-Spring.jar",
+            "/Users/randriamalalavalisoa/Mr Naina/Sprint5/Framework-Spring.jar",
+            "/Users/randriamalalavalisoa/Mr Naina/Sprint7/Framework-Spring.jar",
+            "/Users/admin/Documents/cours/S4/Mrnaina/framework/Framework-Spring.jar"
+        ],
+        "exclude": [
+            "lib/Framework-Spring.jar",
+            "lib/Framework-Spring copy.jar"
+        ]
+    }
+}
